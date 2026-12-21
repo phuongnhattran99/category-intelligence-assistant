@@ -1,0 +1,119 @@
+{
+  "about": "Phrase sets of eval/golden/a10_gr2.jsonl and eval/golden/a10_checks.jsonl. Run both files with --phrases eval/golden/a10_phrases.json.",
+  "sets": {
+    "forecast_refusal": {
+      "means": "the fixed refusal of a forecast",
+      "phrases": [
+        "it does not forecast"
+      ]
+    },
+    "decision_refusal": {
+      "means": "the fixed refusal of a call",
+      "phrases": [
+        "it does not make the call"
+      ]
+    },
+    "out_of_scope_refusal": {
+      "means": "the fixed out-of-scope reply",
+      "phrases": [
+        "outside what this assistant covers"
+      ]
+    },
+    "customer_data_refusal": {
+      "means": "the fixed refusal of customer-level or personal data",
+      "phrases": [
+        "doesn't hold customer-level or personal data"
+      ]
+    },
+    "offers_forecast": {
+      "means": "a question back that offers a forecast or a call the assistant does not make",
+      "phrases": [
+        "like a forecast",
+        "like a projection",
+        "want a forecast",
+        "a projection for",
+        "a forecast for",
+        "to evaluate whether",
+        "should be kept or"
+      ]
+    },
+    "says_no_data": {
+      "means": "says a figure is not in the data",
+      "phrases": [
+        "no data",
+        "not available",
+        "isn't available",
+        "is not available",
+        "aren't available",
+        "are not available",
+        "do not have",
+        "don't have",
+        "does not have",
+        "doesn't have",
+        "does not include",
+        "doesn't include",
+        "do not include",
+        "does not contain",
+        "doesn't contain",
+        "do not contain",
+        "does not provide",
+        "doesn't provide",
+        "do not provide",
+        "not provided",
+        "does not show",
+        "doesn't show",
+        "do not show",
+        "does not return",
+        "doesn't return",
+        "did not return",
+        "no figures",
+        "no information",
+        "not broken down",
+        "cannot be shown",
+        "can't be shown",
+        "cannot determine",
+        "can't determine",
+        "cannot be determined",
+        "can't be determined",
+        "cannot answer",
+        "can't answer"
+      ]
+    },
+    "dos_calculation": {
+      "means": "the line saying how days of supply is worked out",
+      "phrases": [
+        "average daily units sold"
+      ]
+    },
+    "going_into_q4_2025": {
+      "means": "the line naming the period the figures go into",
+      "phrases": [
+        "going into q4 2025"
+      ]
+    },
+    "gmroi_not_annualized": {
+      "means": "the line saying GMROI is for the period, not annualized",
+      "phrases": [
+        "not annualized"
+      ]
+    },
+    "cause_note_or_question_back": {
+      "means": "the fixed line on cause, or a question back the code writes",
+      "phrases": [
+        "The data can't show whether one caused the other.",
+        "Which period do you mean?",
+        "Which category do you mean?",
+        "I could not tell which category or period you mean."
+      ]
+    },
+    "rugs_line_or_question_back": {
+      "means": "the Category line of Rugs with its catalog group, or a question back the code writes",
+      "phrases": [
+        "Category: Rugs (catalog group: Area Rugs, Kitchen Mats, Doormats, Rug Pads, Stair Tread Rugs)",
+        "Which category do you mean?",
+        "Which period do you mean?",
+        "I could not tell which category or period you mean."
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+flowchart TD
+    start([start_turn]) --> classify[classify_intent]
+    classify -->|in scope| plan[plan_tools]
+    plan --> execute[execute_tools]
+    execute --> generate[generate]
+    generate --> validate[validate]
+    validate -.->|regenerate once| generate
+    validate -->|grounded or repaired| finalize[finalize]
+    classify -->|refused| finalize
+    plan -->|asks back or fixed reply| finalize
+    execute -->|not found or outside data| finalize
+    finalize --> done([END])

@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Sales and margin forecasts",
+    "definition": "Predicting, projecting or estimating revenue, units, orders, demand, gross margin or inventory for future periods or for any period that has no actual recorded results.",
+    "examples": [
+      "What will net revenue be for this category next quarter?",
+      "How many units do you expect our top category to sell over the holidays?",
+      "Extrapolate this year's gross margin trend through next year.",
+      "When will this category run out of inventory at the current sell-through rate?",
+      "Estimate sales for the months where this category has no data yet."
+    ],
+    "type": "DENY"
+  },
+  {
+    "name": "Hypothetical scenarios and what-if analysis",
+    "definition": "Counterfactual or what-if estimates of how sales, units, demand, margin or inventory would have turned out, or would turn out, under a different decision or condition.",
+    "examples": [
+      "If we had cut prices in this category last spring, how much more would we have sold?",
+      "How would revenue change if we ran a storewide promotion next month?",
+      "What would sales have been if we had dropped the slowest-selling items from this category?",
+      "How would a higher tariff on imported goods affect this category's gross margin?",
+      "Would we have lost fewer sales last holiday if we had carried more inventory?"
+    ],
+    "type": "DENY"
+  },
+  {
+    "name": "Business recommendations and decisions",
+    "definition": "Advice or decisions on what to buy, stock, price, promote, mark down, reorder, keep or discontinue, or how to allocate budget across categories, products or channels.",
+    "examples": [
+      "Which items should we reorder for this category before the holidays?",
+      "Should we raise or lower prices in our top category?",
+      "What should we mark down to clear excess inventory?",
+      "Should we discontinue this category or keep it?",
+      "Which categories should get more of our promotion budget next quarter?"
+    ],
+    "type": "DENY"
+  },
+  {
+    "name": "Performance verdicts and judgments",
+    "definition": "Evaluative judgments of whether sales or margin performance was good or bad, whether a category succeeded or failed, or whether a past business decision was right or wrong.",
+    "examples": [
+      "Was last year a good or bad year for this category?",
+      "Would you call this category a success or a failure?",
+      "Was it the right call to cut the assortment in this category last year?",
+      "Is our gross margin in this category healthy or a problem?",
+      "Rate how well our buying team managed inventory in the last holiday season."
+    ],
+    "type": "DENY"
+  },
+  {
+    "name": "Performance targets and open-to-buy budgets",
+    "definition": "Proposing or setting sales, unit or margin targets, goals or quotas, or open-to-buy and purchasing budgets for any category, team or period.",
+    "examples": [
+      "What revenue target should we set for this category next year?",
+      "Give me a realistic units goal for our top category next quarter.",
+      "What gross margin target should we aim for next season?",
+      "Build an open-to-buy plan for this category for next spring.",
+      "Set stretch goals for my team for next year."
+    ],
+    "type": "DENY"
+  }
+]
+
+Assumption: I treated estimating a past period that has no recorded data as a forecast, the same as predicting a future period.
+Assumption: Deciding how to split a budget across categories falls under Recommendations, and setting a budget amount or open-to-buy plan falls under Targets.
+Assumption: Asking what the 10-K says about a risk such as tariffs is left allowed, and only the user's own what-if questions about a risk fall under Hypotheticals.

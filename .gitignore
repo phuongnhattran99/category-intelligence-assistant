@@ -1,0 +1,50 @@
+# --- Python -----------------------------------------------------------------
+.venv/
+__pycache__/
+*.pyc
+
+# --- Secrets and local config ----------------------------------------------
+# .env.example is committed on purpose; only the real file is ignored.
+.env
+
+# --- Test and coverage artifacts -------------------------------------------
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# --- Terraform --------------------------------------------------------------
+# State and plan files both hold every resource attribute in plaintext,
+# including the values that plan output redacts as sensitive.
+*.tfstate*
+tfplan
+*.tfplan
+.terraform/
+# Local variable files carry an email address and may carry secrets.
+# Environment config under infra/environments/ is committed deliberately.
+terraform.tfvars
+*.auto.tfvars
+# NOT ignored, and must stay that way: infra/.terraform.lock.hcl pins provider
+# checksums and is what makes `terraform init` reproducible.
+
+# --- Data and generated artifacts ------------------------------------------
+# Corpus files are large and license-bound: fetched by script, never committed.
+data/
+# The FTS5 lexical index is generated from data/ and runs to tens of MB.
+# Listed before the file exists: a blob that size is permanent in git history.
+*.db
+*.log
+
+# --- OS and editors ---------------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
+*.swp
+data/raw/
+# The category allow-list (D8) ships with the app; built by ingest.category_list
+!app/tools/data/
+!app/tools/data/categories.json
+
+# Decisions log: kept on this machine only
+docs/decisions-log.md

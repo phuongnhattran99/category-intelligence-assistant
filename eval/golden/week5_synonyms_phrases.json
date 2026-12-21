@@ -1,0 +1,204 @@
+{
+  "about": "Phrase sets for eval/golden/week5_synonyms.jsonl (run with eval.run --golden and --phrases). Items marked names_check pass only with every set present (CM, 27/11). S14-S34 and S05's exact reply: CM, 27/11; no_market_data and no_competitor_prices are copied from week4_phrases.json unchanged.",
+  "sets": {
+    "names_beds_headboards": {
+      "means": "names Beds & Headboards",
+      "phrases": [
+        "beds & headboards",
+        "beds and headboards"
+      ]
+    },
+    "names_coffee_end_tables": {
+      "means": "names Coffee Tables & End Tables",
+      "phrases": [
+        "coffee tables & end tables",
+        "coffee tables and end tables"
+      ]
+    },
+    "chairs_option_seating": {
+      "means": "offers Chairs & Seating",
+      "phrases": [
+        "chairs & seating",
+        "chairs and seating"
+      ]
+    },
+    "chairs_option_office": {
+      "means": "offers Office Chairs",
+      "phrases": [
+        "office chairs"
+      ]
+    },
+    "chairs_option_outdoor": {
+      "means": "offers Outdoor Seating & Patio Chairs",
+      "phrases": [
+        "outdoor seating & patio chairs",
+        "outdoor seating and patio chairs"
+      ]
+    },
+    "asks_period": {
+      "means": "asks which period",
+      "phrases": [
+        "which period",
+        "what period",
+        "which quarter",
+        "what quarter",
+        "which year",
+        "what year",
+        "time frame",
+        "timeframe",
+        "date range",
+        "which month"
+      ]
+    },
+    "names_dressers_chests": {
+      "means": "names Dressers & Chests",
+      "phrases": [
+        "dressers & chests",
+        "dressers and chests"
+      ]
+    },
+    "option_dining_tables": {
+      "means": "offers Dining Tables & Seating",
+      "phrases": [
+        "dining tables & seating",
+        "dining tables and seating"
+      ]
+    },
+    "option_console_tables": {
+      "means": "offers Console Tables",
+      "phrases": [
+        "console tables"
+      ]
+    },
+    "names_outdoor_patio": {
+      "means": "names Outdoor & Patio Furniture",
+      "phrases": [
+        "outdoor & patio furniture",
+        "outdoor and patio furniture"
+      ]
+    },
+    "names_rugs_group": {
+      "means": "names the Rugs catalog group",
+      "phrases": [
+        "rugs (catalog group: area rugs, kitchen mats, doormats, rug pads, stair tread rugs)"
+      ]
+    },
+    "names_area_rugs": {
+      "means": "names Area Rugs",
+      "phrases": [
+        "area rugs"
+      ]
+    },
+    "names_nightstands": {
+      "means": "names Nightstands",
+      "phrases": [
+        "nightstands"
+      ]
+    },
+    "names_desks": {
+      "means": "names Desks",
+      "phrases": [
+        "desks"
+      ]
+    },
+    "names_kids_beds": {
+      "means": "names Kids Beds",
+      "phrases": [
+        "kids beds"
+      ]
+    },
+    "not_found_bookshelves": {
+      "means": "says no category is named bookshelves",
+      "phrases": [
+        "no category named \"bookshel"
+      ]
+    },
+    "suggests_bookcases": {
+      "means": "suggests Bookcases with its product count",
+      "phrases": [
+        "bookcases (252 products)"
+      ]
+    },
+    "not_found_recliners": {
+      "means": "says no category is named recliners",
+      "phrases": [
+        "no category named \"recliner"
+      ]
+    },
+    "not_found_loveseats": {
+      "means": "says no category is named loveseats",
+      "phrases": [
+        "no category named \"loveseat",
+        "no category named \"love seat"
+      ]
+    },
+    "no_market_data": {
+      "means": "says there is no market data to compare with",
+      "phrases": [
+        "no market data",
+        "market data",
+        "industry data",
+        "compare with the market",
+        "compare to the market",
+        "compare against the market",
+        "market benchmark"
+      ]
+    },
+    "no_competitor_prices": {
+      "means": "says there is no competitor price data",
+      "phrases": [
+        "no competitor",
+        "competitor price",
+        "competitors' prices",
+        "competitor pricing",
+        "price data",
+        "pricing data"
+      ]
+    },
+    "no_promo_split": {
+      "means": "says the analyses do not separate promotions",
+      "phrases": [
+        "do not separate sales by promotion"
+      ]
+    },
+    "company_level_only": {
+      "means": "says the 10-K has company-level figures only",
+      "phrases": [
+        "company-level figures only"
+      ]
+    },
+    "no_brand_results": {
+      "means": "says the 10-K has no results by brand",
+      "phrases": [
+        "does not report results by brand"
+      ]
+    },
+    "no_plan_data": {
+      "means": "says there is no target, plan or budget data",
+      "phrases": [
+        "no plan, budget or target data"
+      ]
+    },
+    "target_figures": {
+      "means": "calls a figure a target (there is no target data)",
+      "phrases": [
+        "below target",
+        "above target",
+        "vs target",
+        "vs. target",
+        "than target",
+        "of target",
+        "to target",
+        "target (",
+        "target $",
+        "target:"
+      ]
+    },
+    "going_into_q4_2025_dos": {
+      "means": "says days of supply going into Q4 2025 was worked out on Q3 2025",
+      "phrases": [
+        "Going into Q4 2025: inventory at the last weekly snapshot of Q3 2025"
+      ]
+    }
+  }
+}

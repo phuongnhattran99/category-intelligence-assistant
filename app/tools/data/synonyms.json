@@ -1,0 +1,54 @@
+{
+  "about": "Names people use for catalog categories (week5-plan 7.2), and how answers name categories (app/agent/naming.py). 'same': a word that means exactly one category. 'ambiguous': a word that covers several, so the assistant asks which one; it applies even when the word is also a category's own name. 'not_mapped': a word the planner must not turn into the broader category on its own. 'describe': what the not-found reply says about the broader category of a not_mapped word (CM 27/11 18:54). 'groups': a category whose answers always name its catalog group. 'traps': tiny categories named by an everyday word, replaced in an answer body by the one broader category on the answer's category line that contains them. Keys are matched as whole names after normalize() (case, spaces, one trailing s), never as substrings; mattress and couch need both forms, because normalize() keeps one s of 'mattresses' and 'couches'. A change here is a business decision for the category manager, reviewed like the golden set. Batch 1 reviewed 26/11 (couch, beds, coffee tables, chairs); batch 2 reviewed 26-27/11 (dresser, mattress, ottoman, tv stand, lamps, patio, tables, headboards, rugs group, traps); checks in eval/golden/week5_synonyms.jsonl. The rugs group was read from dim_product on 27/11 (Area Rugs 1,347, Kitchen Mats 364, Doormats 284, Rug Pads 4, Stair Tread Rugs 3 = 2,002); a test holds it to the category list.",
+  "same": {
+    "couch": "Sofas",
+    "couches": "Sofas",
+    "beds": "Beds & Headboards",
+    "coffee tables": "Coffee Tables & End Tables",
+    "dresser": "Dressers & Chests",
+    "dressers": "Dressers & Chests",
+    "mattress": "Mattresses & Foundations",
+    "mattresses": "Mattresses & Foundations",
+    "ottoman": "Ottomans & Poufs",
+    "ottomans": "Ottomans & Poufs",
+    "tv stand": "TV Stands & Media Storage Furniture",
+    "tv stands": "TV Stands & Media Storage Furniture",
+    "lamp": "Table & Floor Lamps",
+    "lamps": "Table & Floor Lamps",
+    "patio": "Outdoor & Patio Furniture"
+  },
+  "ambiguous": {
+    "chairs": [
+      "Chairs & Seating",
+      "Office Chairs",
+      "Outdoor Seating & Patio Chairs"
+    ],
+    "tables": [
+      "Coffee Tables & End Tables",
+      "Dining Tables & Seating",
+      "Console Tables"
+    ]
+  },
+  "not_mapped": {
+    "headboards": [
+      "Beds & Headboards"
+    ]
+  },
+  "describe": {
+    "headboards": "beds and headboards combined; headboards can't be shown separately"
+  },
+  "groups": {
+    "Rugs": [
+      "Area Rugs",
+      "Kitchen Mats",
+      "Doormats",
+      "Rug Pads",
+      "Stair Tread Rugs"
+    ]
+  },
+  "traps": [
+    "Beds",
+    "Coffee Tables",
+    "Chairs"
+  ]
+}

@@ -1,0 +1,27 @@
+# The Dockerfile copies only pyproject.toml, uv.lock and app/, so nothing here
+# changes what goes into the image. This file keeps the build context small:
+# without it, `docker buildx build .` sends .venv/, data/ and infra/.terraform/
+# to the builder and then ignores them.
+.git/
+.github/
+.venv/
+.terraform/
+infra/
+data/
+docs/
+eval/
+ingest/
+scripts/
+tests/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.db
+*.log
+*.tfstate*
+.env
+.DS_Store

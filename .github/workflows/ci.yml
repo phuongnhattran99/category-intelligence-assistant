@@ -1,0 +1,104 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - run: uv python install 3.11
+      - run: uv sync --all-groups
+
+      - name: Lint
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+
+      # The whole suite runs against FakeProvider: no AWS credentials, no
+      # network, no spend. CI must never be a reason the project costs money.
+      - name: Tests
+        run: uv run pytest --cov=app --cov-report=term-missing --cov-fail-under=80
+
+  terraform:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.9.8
+
+      - run: terraform -chdir=infra fmt -check -diff
+      - run: terraform -chdir=infra init -backend=false -input=false
+      - run: terraform -chdir=infra validate
+
+  build:
+    needs: [quality, terraform]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: docker/setup-buildx-action@v3
+
+      # linux/amd64 explicitly. The development machine is Apple Silicon, and an
+      # arm64 image fails on an amd64 host only at runtime, after a build and a
+      # push that both looked fine.
+      - name: Build image
+        id: build
+        continue-on-error: true
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64
+          push: false
+          load: true
+          tags: category-intelligence:${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      # ECR Public limits pulls without a login by IP, and runners share IPs:
+      # "429 toomanyrequests: Data limit exceeded" on the Lambda adapter image
+      # (164d14c, attempt 1; 5 runs in the last 30 needed a re-run). One more
+      # try after a pause. A real build error fails twice and the job is red.
+      - name: Wait before building again
+        if: steps.build.outcome == 'failure'
+        run: sleep 60
+
+      - name: Build image again
+        if: steps.build.outcome == 'failure'
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64
+          push: false
+          load: true
+          tags: category-intelligence:${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Container starts and answers /health
+        run: |
+          docker run -d --name ci -p 8080:8080 category-intelligence:${{ github.sha }}
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:8080/health; then exit 0; fi
+            sleep 1
+          done
+          echo "container never became healthy"
+          docker logs ci
+          exit 1

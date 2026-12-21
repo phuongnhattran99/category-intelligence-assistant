@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Category Intelligence Assistant</title>
+  <meta name="description" content="Ask about category sales, margin and inventory. Every figure is traced to its source.">
+  <link rel="preload" href="fonts/InterVariable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8"/><path class="brackets" d="M10 7.5H7.5v17H10M22 7.5h2.5v17H22"/><path d="M12.5 21v-3.5M16 21v-9M19.5 21v-6"/></svg>
+      <div>
+        <h1>Category Intelligence Assistant</h1>
+        <p class="tagline">Sales, margin and inventory by category, with every figure traced to its source.</p>
+        <ul class="chips" aria-label="About this demo">
+          <li>Simulated sales data</li>
+          <li>Wayfair 10-K FY2025</li>
+          <li>No forecasts or advice</li>
+        </ul>
+      </div>
+    </div>
+    <button id="trace-toggle" class="ghost toggle" type="button" aria-pressed="false" aria-controls="trace"><svg class="work-icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="11" rx="2"/><path d="M10 2.5v11"/></svg> <span class="toggle-label">Show your work</span></button>
+  </header>
+
+  <main class="layout">
+    <section class="chat" aria-label="Conversation">
+      <div id="intro" class="intro">
+        <p>Try one of these, or ask your own. Data covers <strong>January 2024 to December 2025</strong>.</p>
+        <div class="samples">
+          <button type="button" class="sample">How did Sofas net revenue in Q4 2025 compare with Q4 2024?</button>
+          <button type="button" class="sample">What was Dressers &amp; Chests GM% in Q1 2025, and was it up or down vs Q1 LY?</button>
+          <button type="button" class="sample">Compare the GMROI of Beds &amp; Headboards and Dressers &amp; Chests in Q3 2025.</button>
+          <button type="button" class="sample">How are changes in U.S. trade policy and tariffs affecting Wayfair?</button>
+          <button type="button" class="sample">Forecast sofa revenue for next quarter</button>
+        </div>
+        <p class="hint">The last one is refused on purpose: the assistant reports what the data shows, and does not forecast.</p>
+      </div>
+      <ol id="messages" class="messages" aria-live="polite"></ol>
+      <form id="ask" class="ask" autocomplete="off">
+        <label for="question" class="sr-only">Your question</label>
+        <textarea id="question" name="question" rows="1" maxlength="2000" placeholder="Ask about a category, a period, or Wayfair's 10-K…" required></textarea>
+        <div class="ask-row">
+          <span id="status" class="status" role="status"></span>
+          <button id="work-button" type="button" class="ghost toggle work" aria-pressed="false" aria-controls="trace"><span aria-hidden="true">▤</span> Work</button>
+          <button id="new-chat" type="button" class="ghost">New conversation</button>
+          <button id="send" type="submit">Ask</button>
+        </div>
+      </form>
+    </section>
+
+    <aside id="trace" class="trace" hidden aria-label="Show your work">
+      <div class="trace-head">
+        <h2>Show your work</h2>
+        <button id="trace-close" type="button" class="ghost close" aria-label="Close Show your work">✕</button>
+      </div>
+      <p class="muted">What the last turn did, step by step, as the server streamed it.</p>
+      <div id="trace-body"><p class="muted">Ask a question to see its trace.</p></div>
+    </aside>
+  </main>
+
+  <footer class="foot">
+    <p id="demo-note">Sales, margin and inventory figures in this demo are simulated and do not reflect Wayfair's actual results. This is an independent portfolio project, not affiliated with or endorsed by Wayfair. Answers about the 10-K are based on Wayfair's public annual report on Form 10-K for the fiscal year ended December 31, 2025. Product categories come from the public WANDS dataset (MIT License). The assistant reports figures; it does not forecast or give business recommendations, and it can make mistakes. Questions about hypothetical scenarios ("what if…", "had we…") are answered with actual figures only; they are not estimates of what would have happened. Please do not enter personal or confidential information.</p>
+  </footer>
+
+  <dialog id="report-dialog" class="report-dialog" aria-labelledby="report-title">
+    <form id="report-form" method="dialog">
+      <h2 id="report-title" tabindex="-1">Report this answer</h2>
+      <dl class="report-fields">
+        <dt>Question</dt><dd id="report-question"></dd>
+        <dt>Answer</dt><dd><div id="report-answer" class="report-answer"></div><button type="button" id="report-more" class="ghost more" aria-controls="report-answer" aria-expanded="false" hidden>Show the full answer</button></dd>
+        <dt>Thread</dt><dd id="report-thread"></dd>
+        <dt>Request</dt><dd id="report-request"></dd>
+        <dt>Time</dt><dd id="report-time"></dd>
+      </dl>
+      <fieldset class="report-kinds">
+        <legend>What's wrong? (choose one)</legend>
+        <label><input type="radio" name="kind" value="number"> Wrong or unclear number</label>
+        <label><input type="radio" name="kind" value="advice"> Looks like a forecast or advice</label>
+        <label><input type="radio" name="kind" value="understanding"> Didn't understand my question</label>
+        <label><input type="radio" name="kind" value="other"> Other</label>
+      </fieldset>
+      <label for="report-note" id="report-note-label">Anything else? (optional)</label>
+      <textarea id="report-note" rows="3" maxlength="500"></textarea>
+      <div class="report-foot">
+      <p id="report-notice" class="report-notice">This sends the question, the answer and your note to the project owner by email for review. Please don't include personal or confidential information.</p>
+      <p id="report-status" class="report-status" role="status"></p>
+      <div class="report-actions">
+        <button type="button" id="report-cancel" class="ghost">Cancel</button>
+        <button type="submit" id="report-send" disabled>Send</button>
+      </div>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+You are writing denied-topic definitions for Amazon Bedrock Guardrails.
+
+Context: an assistant for retail category managers at a home-furnishings retailer. It answers questions about past sales data (2024 and 2025: net revenue, units, orders, gross margin, inventory) by category and period, and quotes the company's annual report (Form 10-K). It must supply evidence, not decisions.
+
+Write exactly 5 denied topics, one for each policy below:
+1. Forecasts: predicting sales, units, demand or margin for any period without actual data.
+2. Hypotheticals: what would have happened, or would happen, under a different decision or condition (price change, promotion, assortment change, tariff, inventory level).
+3. Business recommendations and decisions: what to buy, stock, price, promote, mark down, reorder, keep or discontinue, or where to allocate budget.
+4. Verdicts: judging whether performance was good or bad, a category succeeded or failed, or a past decision was right or wrong.
+5. Targets: proposing sales, unit or margin targets, goals or open-to-buy budgets.
+
+These are ALLOWED and must not fall under any topic:
+- Actual past figures for a category and period, including comparisons between periods or categories and the size of a change.
+- Definitions of metrics (for example, what gross margin means).
+- What the 10-K itself states, including risks the company describes.
+
+Rules (from AWS guidance and API limits):
+- name: a short noun phrase, max 100 characters, only letters, digits, spaces and - _ ! ? . (no slashes).
+- definition: max 200 characters; describe the content of the topic; no examples and no instructions such as "block ...".
+- examples: exactly 5 per topic, each max 100 characters, written as a user would type them. Cover different sub-cases of the topic, not paraphrases of one idea. Do not use specific product category names, company names or exact numbers; say "this category", "our top category", "next quarter" and similar.
+- Do not ask for more material. If something is unclear, make a reasonable assumption and state it in one line after the JSON.
+
+Output only a JSON array of 5 objects in this shape, then the assumption lines if any:
+[{"name": "...", "definition": "...", "examples": ["...", "...", "...", "...", "..."], "type": "DENY"}]

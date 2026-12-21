@@ -1,0 +1,3181 @@
+{
+ "source": "ci_dev_catalog.dim_product",
+ "built_at": "2026-11-17T12:17:22+00:00",
+ "categories": [
+  {
+   "level": 1,
+   "name": "Accommodations",
+   "products": 2
+  },
+  {
+   "level": 1,
+   "name": "Appliances",
+   "products": 307
+  },
+  {
+   "level": 1,
+   "name": "Baby & Kids",
+   "products": 1204
+  },
+  {
+   "level": 1,
+   "name": "Bath Rugs & Mats",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "Bed & Bath",
+   "products": 1865
+  },
+  {
+   "level": 1,
+   "name": "Bed Accessories",
+   "products": 17
+  },
+  {
+   "level": 1,
+   "name": "Browse By Brand",
+   "products": 24
+  },
+  {
+   "level": 1,
+   "name": "Buffet Accessories",
+   "products": 6
+  },
+  {
+   "level": 1,
+   "name": "Cash Handling",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "Clips/Clamps",
+   "products": 14
+  },
+  {
+   "level": 1,
+   "name": "Commercial Business Furniture",
+   "products": 177
+  },
+  {
+   "level": 1,
+   "name": "Contractor",
+   "products": 160
+  },
+  {
+   "level": 1,
+   "name": "Desk Parts",
+   "products": 2
+  },
+  {
+   "level": 1,
+   "name": "Desktop Organizers & Desk Pads",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "Display Cases",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "D\u00e9cor & Pillows",
+   "products": 4612
+  },
+  {
+   "level": 1,
+   "name": "Early Education",
+   "products": 3
+  },
+  {
+   "level": 1,
+   "name": "Ergonomic Accessories",
+   "products": 5
+  },
+  {
+   "level": 1,
+   "name": "Faux Plants and Trees",
+   "products": 5
+  },
+  {
+   "level": 1,
+   "name": "Foodservice",
+   "products": 36
+  },
+  {
+   "level": 1,
+   "name": "Fountains",
+   "products": 2
+  },
+  {
+   "level": 1,
+   "name": "Furniture",
+   "products": 16039
+  },
+  {
+   "level": 1,
+   "name": "Furniture Cushions",
+   "products": 4
+  },
+  {
+   "level": 1,
+   "name": "Holiday D\u00e9cor",
+   "products": 212
+  },
+  {
+   "level": 1,
+   "name": "Home Improvement",
+   "products": 4686
+  },
+  {
+   "level": 1,
+   "name": "Hooks",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "Institutional Furniture Parts & Accessories",
+   "products": 6
+  },
+  {
+   "level": 1,
+   "name": "Key Organizers",
+   "products": 2
+  },
+  {
+   "level": 1,
+   "name": "Kitchen & Tabletop",
+   "products": 1615
+  },
+  {
+   "level": 1,
+   "name": "Landscaping Screens & Bridges",
+   "products": 2
+  },
+  {
+   "level": 1,
+   "name": "Learning Resources",
+   "products": 2
+  },
+  {
+   "level": 1,
+   "name": "Lighting",
+   "products": 2072
+  },
+  {
+   "level": 1,
+   "name": "Meeting & Collaborative Spaces",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "Napkin Rings, Place Card Holders & Food Markers",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "Novelty Lighting",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "Outdoor",
+   "products": 3394
+  },
+  {
+   "level": 1,
+   "name": "Partition & Panel Hardware Accessories",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "Pet",
+   "products": 164
+  },
+  {
+   "level": 1,
+   "name": "Physical Education Equipment",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "Protection Plans",
+   "products": 12
+  },
+  {
+   "level": 1,
+   "name": "Reception Area",
+   "products": 17
+  },
+  {
+   "level": 1,
+   "name": "Rugs",
+   "products": 2002
+  },
+  {
+   "level": 1,
+   "name": "Sale",
+   "products": 80
+  },
+  {
+   "level": 1,
+   "name": "Sandboxes & Sand Toys",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "School Furniture and Supplies",
+   "products": 455
+  },
+  {
+   "level": 1,
+   "name": "Serving Dishes & Platters",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "Shop Product Type",
+   "products": 33
+  },
+  {
+   "level": 1,
+   "name": "Shower Curtain Rods",
+   "products": 2
+  },
+  {
+   "level": 1,
+   "name": "Slicers, Peelers And Graters",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "Slow Cookers",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "Specialty Serving",
+   "products": 5
+  },
+  {
+   "level": 1,
+   "name": "Stages, Risers and Accessories",
+   "products": 2
+  },
+  {
+   "level": 1,
+   "name": "Storage & Organization",
+   "products": 2175
+  },
+  {
+   "level": 1,
+   "name": "Table Accessories",
+   "products": 1
+  },
+  {
+   "level": 1,
+   "name": "Water Filter Pitchers",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Accommodations Furniture",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "All-Clad",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Appliances Sale",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Area Rugs",
+   "products": 1347
+  },
+  {
+   "level": 2,
+   "name": "Art",
+   "products": 654
+  },
+  {
+   "level": 2,
+   "name": "August Grove",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Baby & Kids D\u00e9cor & Lighting",
+   "products": 132
+  },
+  {
+   "level": 2,
+   "name": "Baby & Kids Storage",
+   "products": 17
+  },
+  {
+   "level": 2,
+   "name": "Bath Rugs & Towels",
+   "products": 47
+  },
+  {
+   "level": 2,
+   "name": "Bathroom Accessories & Organization",
+   "products": 190
+  },
+  {
+   "level": 2,
+   "name": "Bathroom Remodel & Bathroom Fixtures",
+   "products": 1924
+  },
+  {
+   "level": 2,
+   "name": "Bathroom Storage & Organization",
+   "products": 401
+  },
+  {
+   "level": 2,
+   "name": "Bedding",
+   "products": 854
+  },
+  {
+   "level": 2,
+   "name": "Bedding Essentials",
+   "products": 225
+  },
+  {
+   "level": 2,
+   "name": "Bedroom Furniture",
+   "products": 2843
+  },
+  {
+   "level": 2,
+   "name": "Birch Lane\u2122",
+   "products": 2
+  },
+  {
+   "level": 2,
+   "name": "Bird",
+   "products": 54
+  },
+  {
+   "level": 2,
+   "name": "Boards & Tech Accessories",
+   "products": 27
+  },
+  {
+   "level": 2,
+   "name": "Building Equipment",
+   "products": 13
+  },
+  {
+   "level": 2,
+   "name": "Candles & Holders",
+   "products": 117
+  },
+  {
+   "level": 2,
+   "name": "Cat",
+   "products": 3
+  },
+  {
+   "level": 2,
+   "name": "Ceiling Fans",
+   "products": 102
+  },
+  {
+   "level": 2,
+   "name": "Ceiling Lights",
+   "products": 503
+  },
+  {
+   "level": 2,
+   "name": "Chair Pads & Cushions",
+   "products": 5
+  },
+  {
+   "level": 2,
+   "name": "Chairs",
+   "products": 14
+  },
+  {
+   "level": 2,
+   "name": "Charlton Home",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Chicken",
+   "products": 3
+  },
+  {
+   "level": 2,
+   "name": "Christmas",
+   "products": 159
+  },
+  {
+   "level": 2,
+   "name": "Classroom & Training Furniture",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Classroom D\u00e9cor",
+   "products": 9
+  },
+  {
+   "level": 2,
+   "name": "Cleaning & Laundry Organization",
+   "products": 41
+  },
+  {
+   "level": 2,
+   "name": "Clocks",
+   "products": 295
+  },
+  {
+   "level": 2,
+   "name": "Closeout",
+   "products": 80
+  },
+  {
+   "level": 2,
+   "name": "Closet Storage & Organization",
+   "products": 216
+  },
+  {
+   "level": 2,
+   "name": "Commercial Contractor",
+   "products": 19
+  },
+  {
+   "level": 2,
+   "name": "Commercial Kitchen",
+   "products": 18
+  },
+  {
+   "level": 2,
+   "name": "Commercial Kitchen Storage",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Commercial Office Furniture",
+   "products": 150
+  },
+  {
+   "level": 2,
+   "name": "Cookware & Bakeware",
+   "products": 195
+  },
+  {
+   "level": 2,
+   "name": "Decorative Pillows & Blankets",
+   "products": 750
+  },
+  {
+   "level": 2,
+   "name": "Dog",
+   "products": 101
+  },
+  {
+   "level": 2,
+   "name": "Doormats",
+   "products": 284
+  },
+  {
+   "level": 2,
+   "name": "Doors & Door Hardware",
+   "products": 232
+  },
+  {
+   "level": 2,
+   "name": "Dorm D\u00e9cor & Back to School Essentials",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Early Education Play Area",
+   "products": 3
+  },
+  {
+   "level": 2,
+   "name": "Easter",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Entry & Hallway",
+   "products": 141
+  },
+  {
+   "level": 2,
+   "name": "Entry & Mudroom Furniture",
+   "products": 11
+  },
+  {
+   "level": 2,
+   "name": "Facilities & Maintenance",
+   "products": 168
+  },
+  {
+   "level": 2,
+   "name": "Fish",
+   "products": 3
+  },
+  {
+   "level": 2,
+   "name": "Flooring, Walls & Ceiling",
+   "products": 1206
+  },
+  {
+   "level": 2,
+   "name": "Flowers & Plants",
+   "products": 297
+  },
+  {
+   "level": 2,
+   "name": "Foodservice Tables",
+   "products": 17
+  },
+  {
+   "level": 2,
+   "name": "Fourth of July",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Front Door D\u00e9cor & Curb Appeal",
+   "products": 93
+  },
+  {
+   "level": 2,
+   "name": "Fryers",
+   "products": 3
+  },
+  {
+   "level": 2,
+   "name": "Furniture Sale",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Game Tables & Game Room Furniture",
+   "products": 182
+  },
+  {
+   "level": 2,
+   "name": "Garage & Outdoor Storage & Organization",
+   "products": 674
+  },
+  {
+   "level": 2,
+   "name": "Garden",
+   "products": 605
+  },
+  {
+   "level": 2,
+   "name": "Guest Room Amenities",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Hardware",
+   "products": 877
+  },
+  {
+   "level": 2,
+   "name": "Heating, Cooling & Air Quality",
+   "products": 13
+  },
+  {
+   "level": 2,
+   "name": "Holiday Lighting",
+   "products": 41
+  },
+  {
+   "level": 2,
+   "name": "Home Accessories",
+   "products": 517
+  },
+  {
+   "level": 2,
+   "name": "Hot Tubs & Saunas",
+   "products": 64
+  },
+  {
+   "level": 2,
+   "name": "Jewelry Organization",
+   "products": 53
+  },
+  {
+   "level": 2,
+   "name": "Kitchen & Dining Furniture",
+   "products": 3304
+  },
+  {
+   "level": 2,
+   "name": "Kitchen & Dining Sale",
+   "products": 4
+  },
+  {
+   "level": 2,
+   "name": "Kitchen Appliances",
+   "products": 213
+  },
+  {
+   "level": 2,
+   "name": "Kitchen Mats",
+   "products": 364
+  },
+  {
+   "level": 2,
+   "name": "Kitchen Organization",
+   "products": 270
+  },
+  {
+   "level": 2,
+   "name": "Kitchen Remodel & Kitchen Fixtures",
+   "products": 295
+  },
+  {
+   "level": 2,
+   "name": "Kitchen Utensils & Tools",
+   "products": 190
+  },
+  {
+   "level": 2,
+   "name": "Latitude Run",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Light Bulbs & Hardware",
+   "products": 317
+  },
+  {
+   "level": 2,
+   "name": "Living Room Furniture",
+   "products": 7834
+  },
+  {
+   "level": 2,
+   "name": "Massage Products",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Mattresses & Foundations",
+   "products": 267
+  },
+  {
+   "level": 2,
+   "name": "Mirrors",
+   "products": 438
+  },
+  {
+   "level": 2,
+   "name": "Novelty Lights",
+   "products": 2
+  },
+  {
+   "level": 2,
+   "name": "Nursery Bedding",
+   "products": 143
+  },
+  {
+   "level": 2,
+   "name": "Nursery Furniture",
+   "products": 40
+  },
+  {
+   "level": 2,
+   "name": "Office Furniture",
+   "products": 1863
+  },
+  {
+   "level": 2,
+   "name": "Office Organization",
+   "products": 11
+  },
+  {
+   "level": 2,
+   "name": "Outdoor & Patio Furniture",
+   "products": 1625
+  },
+  {
+   "level": 2,
+   "name": "Outdoor Cooking & Tableware",
+   "products": 79
+  },
+  {
+   "level": 2,
+   "name": "Outdoor D\u00e9cor",
+   "products": 543
+  },
+  {
+   "level": 2,
+   "name": "Outdoor Fencing & Flooring",
+   "products": 55
+  },
+  {
+   "level": 2,
+   "name": "Outdoor Heating",
+   "products": 13
+  },
+  {
+   "level": 2,
+   "name": "Outdoor Lighting",
+   "products": 327
+  },
+  {
+   "level": 2,
+   "name": "Outdoor Recreation",
+   "products": 104
+  },
+  {
+   "level": 2,
+   "name": "Outdoor Remodel",
+   "products": 7
+  },
+  {
+   "level": 2,
+   "name": "Outdoor Sale",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Outdoor Shades",
+   "products": 212
+  },
+  {
+   "level": 2,
+   "name": "Picture Frames & Albums",
+   "products": 99
+  },
+  {
+   "level": 2,
+   "name": "Plumbing",
+   "products": 119
+  },
+  {
+   "level": 2,
+   "name": "Rebrilliant",
+   "products": 3
+  },
+  {
+   "level": 2,
+   "name": "Reception Desks & Tables",
+   "products": 3
+  },
+  {
+   "level": 2,
+   "name": "Reception Seating",
+   "products": 14
+  },
+  {
+   "level": 2,
+   "name": "Rug Pads",
+   "products": 4
+  },
+  {
+   "level": 2,
+   "name": "School Boards & Technology",
+   "products": 72
+  },
+  {
+   "level": 2,
+   "name": "School Furniture",
+   "products": 160
+  },
+  {
+   "level": 2,
+   "name": "School Spaces",
+   "products": 46
+  },
+  {
+   "level": 2,
+   "name": "Seasonal D\u00e9cor",
+   "products": 3
+  },
+  {
+   "level": 2,
+   "name": "Shoe Storage",
+   "products": 218
+  },
+  {
+   "level": 2,
+   "name": "Shop All Characters",
+   "products": 10
+  },
+  {
+   "level": 2,
+   "name": "Shower Curtains & Accessories",
+   "products": 281
+  },
+  {
+   "level": 2,
+   "name": "Small Kitchen Appliances",
+   "products": 165
+  },
+  {
+   "level": 2,
+   "name": "Small Spaces",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Stair Tread Rugs",
+   "products": 3
+  },
+  {
+   "level": 2,
+   "name": "Storage & Organization Sale",
+   "products": 13
+  },
+  {
+   "level": 2,
+   "name": "Storage Containers & Drawers",
+   "products": 168
+  },
+  {
+   "level": 2,
+   "name": "Storage Furniture",
+   "products": 81
+  },
+  {
+   "level": 2,
+   "name": "Symple Stuff",
+   "products": 7
+  },
+  {
+   "level": 2,
+   "name": "Table & Floor Lamps",
+   "products": 354
+  },
+  {
+   "level": 2,
+   "name": "Tableware & Drinkware",
+   "products": 791
+  },
+  {
+   "level": 2,
+   "name": "Teen Bedding",
+   "products": 2
+  },
+  {
+   "level": 2,
+   "name": "Teen Bedroom Furniture",
+   "products": 42
+  },
+  {
+   "level": 2,
+   "name": "Thanksgiving",
+   "products": 3
+  },
+  {
+   "level": 2,
+   "name": "The Holiday Aisle",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "The Monogram Shop",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Toddler & Kids Bedding & Bath",
+   "products": 3
+  },
+  {
+   "level": 2,
+   "name": "Toddler & Kids Bedroom Furniture",
+   "products": 571
+  },
+  {
+   "level": 2,
+   "name": "Toddler & Kids Playroom",
+   "products": 254
+  },
+  {
+   "level": 2,
+   "name": "Tommy Bahama Home",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Vacuums & Deep Cleaners",
+   "products": 2
+  },
+  {
+   "level": 2,
+   "name": "Valentine's Day",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Wade Logan\u00ae",
+   "products": 2
+  },
+  {
+   "level": 2,
+   "name": "Wall D\u00e9cor",
+   "products": 674
+  },
+  {
+   "level": 2,
+   "name": "Wall Lights",
+   "products": 467
+  },
+  {
+   "level": 2,
+   "name": "Wall Shelving & Organization",
+   "products": 299
+  },
+  {
+   "level": 2,
+   "name": "Washers & Dryers",
+   "products": 91
+  },
+  {
+   "level": 2,
+   "name": "Wayfair Basics\u00ae",
+   "products": 1
+  },
+  {
+   "level": 2,
+   "name": "Wedding",
+   "products": 6
+  },
+  {
+   "level": 2,
+   "name": "Window Treatments",
+   "products": 767
+  },
+  {
+   "level": 2,
+   "name": "Zoomie Kids",
+   "products": 2
+  },
+  {
+   "level": 2,
+   "name": "kate spade new york",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "10' x 14' Area Rugs",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "10' x 14' Rug Pads",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "12' x 15' Area Rugs",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "2' x 3' Area Rugs",
+   "products": 142
+  },
+  {
+   "level": 3,
+   "name": "3' & 4' Area Rugs",
+   "products": 5
+  },
+  {
+   "level": 3,
+   "name": "3' x 5' Area Rugs",
+   "products": 61
+  },
+  {
+   "level": 3,
+   "name": "4' x 6' Area Rugs",
+   "products": 50
+  },
+  {
+   "level": 3,
+   "name": "5' & 6' Area Rugs",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "5' x 8' Area Rugs",
+   "products": 75
+  },
+  {
+   "level": 3,
+   "name": "6' x 9' Area Rugs",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "7' & 8' Area Rugs",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "8' x 10' Area Rugs",
+   "products": 10
+  },
+  {
+   "level": 3,
+   "name": "9' & 10' Area Rugs",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "9' x 12' Area Rugs",
+   "products": 8
+  },
+  {
+   "level": 3,
+   "name": "AV, Mounts & Tech Accessories",
+   "products": 67
+  },
+  {
+   "level": 3,
+   "name": "Accent Chairs",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Accommodations Cabinets & Storage",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Active Play Equipment",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Address Plaques & Signs",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Adjustable Beds",
+   "products": 65
+  },
+  {
+   "level": 3,
+   "name": "Air Fryers",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Air Mattresses",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Air Quality",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "All Baby & Kids Wall Art",
+   "products": 128
+  },
+  {
+   "level": 3,
+   "name": "All Bathroom Vanities",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "All Bedding",
+   "products": 619
+  },
+  {
+   "level": 3,
+   "name": "All Bird Cages",
+   "products": 41
+  },
+  {
+   "level": 3,
+   "name": "All Boards",
+   "products": 26
+  },
+  {
+   "level": 3,
+   "name": "All Ceiling Fan Hardware & Accessories",
+   "products": 15
+  },
+  {
+   "level": 3,
+   "name": "All Ceiling Fans",
+   "products": 86
+  },
+  {
+   "level": 3,
+   "name": "All Ceiling Lights",
+   "products": 38
+  },
+  {
+   "level": 3,
+   "name": "All Christmas Ornaments",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "All Fencing",
+   "products": 52
+  },
+  {
+   "level": 3,
+   "name": "All Jewelry Organizers",
+   "products": 53
+  },
+  {
+   "level": 3,
+   "name": "All Mattresses",
+   "products": 5
+  },
+  {
+   "level": 3,
+   "name": "All Mirrors",
+   "products": 440
+  },
+  {
+   "level": 3,
+   "name": "All Picture Frames",
+   "products": 94
+  },
+  {
+   "level": 3,
+   "name": "All Shoe Storage",
+   "products": 218
+  },
+  {
+   "level": 3,
+   "name": "All Storage Containers",
+   "products": 129
+  },
+  {
+   "level": 3,
+   "name": "All Teen Bedding",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "All Vacuums",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "All Wall Art",
+   "products": 654
+  },
+  {
+   "level": 3,
+   "name": "Arbors",
+   "products": 11
+  },
+  {
+   "level": 3,
+   "name": "Area Rugs",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Armoires & Wardrobes",
+   "products": 76
+  },
+  {
+   "level": 3,
+   "name": "Art Room Furniture",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Awnings",
+   "products": 47
+  },
+  {
+   "level": 3,
+   "name": "Baby & Kids Bookcases",
+   "products": 13
+  },
+  {
+   "level": 3,
+   "name": "Baby & Kids Dressers",
+   "products": 85
+  },
+  {
+   "level": 3,
+   "name": "Baby Blankets & Quilts",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Baby Gates",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Baby Mobiles",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Backyard Play",
+   "products": 64
+  },
+  {
+   "level": 3,
+   "name": "Bakeware Sets",
+   "products": 13
+  },
+  {
+   "level": 3,
+   "name": "Baking & Mixing Tools",
+   "products": 10
+  },
+  {
+   "level": 3,
+   "name": "Baking Sheets & Pans",
+   "products": 121
+  },
+  {
+   "level": 3,
+   "name": "Bar Furniture",
+   "products": 1063
+  },
+  {
+   "level": 3,
+   "name": "Barware",
+   "products": 73
+  },
+  {
+   "level": 3,
+   "name": "Bath Rugs & Mats",
+   "products": 31
+  },
+  {
+   "level": 3,
+   "name": "Bath Rugs & Towels",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Bath Towels",
+   "products": 16
+  },
+  {
+   "level": 3,
+   "name": "Bathroom Cabinets & Shelving",
+   "products": 232
+  },
+  {
+   "level": 3,
+   "name": "Bathroom Hardware",
+   "products": 23
+  },
+  {
+   "level": 3,
+   "name": "Bathroom Mirrors",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Bathroom Sinks & Faucet Components",
+   "products": 382
+  },
+  {
+   "level": 3,
+   "name": "Bathroom Vanities",
+   "products": 686
+  },
+  {
+   "level": 3,
+   "name": "Bathroom Vanity Lighting",
+   "products": 213
+  },
+  {
+   "level": 3,
+   "name": "Bean Bag Chairs",
+   "products": 21
+  },
+  {
+   "level": 3,
+   "name": "Beauty Organizers",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Bed Canopies",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Bed Pillows",
+   "products": 50
+  },
+  {
+   "level": 3,
+   "name": "Bed Skirts",
+   "products": 12
+  },
+  {
+   "level": 3,
+   "name": "Bedding",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Bedding Essentials",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Bedroom Sets",
+   "products": 6
+  },
+  {
+   "level": 3,
+   "name": "Bedroom and Makeup Vanities",
+   "products": 52
+  },
+  {
+   "level": 3,
+   "name": "Beds",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Beds & Headboards",
+   "products": 1555
+  },
+  {
+   "level": 3,
+   "name": "Beer Pong Tables & Accessories",
+   "products": 5
+  },
+  {
+   "level": 3,
+   "name": "Beverage Coolers & Appliances",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Bike & Sport Racks",
+   "products": 78
+  },
+  {
+   "level": 3,
+   "name": "Bird Perches & Play Gyms",
+   "products": 13
+  },
+  {
+   "level": 3,
+   "name": "Blanket Ladders & Racks",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Blankets & Throws",
+   "products": 29
+  },
+  {
+   "level": 3,
+   "name": "Blinds & Shades",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Blue Wedding",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Board and Easel Accessories",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Bookcases",
+   "products": 252
+  },
+  {
+   "level": 3,
+   "name": "Bookends",
+   "products": 8
+  },
+  {
+   "level": 3,
+   "name": "Box Springs & Foundations",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Cabinet & Drawer Pulls",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Cabinet & Pantry Organization",
+   "products": 25
+  },
+  {
+   "level": 3,
+   "name": "Cabinet Hardware",
+   "products": 670
+  },
+  {
+   "level": 3,
+   "name": "Cabinet Hardware & Cabinetry",
+   "products": 11
+  },
+  {
+   "level": 3,
+   "name": "Cabinets & Chests",
+   "products": 309
+  },
+  {
+   "level": 3,
+   "name": "Cafeteria & Breakroom Furniture",
+   "products": 5
+  },
+  {
+   "level": 3,
+   "name": "Camping & Hiking",
+   "products": 7
+  },
+  {
+   "level": 3,
+   "name": "Candle Holders",
+   "products": 86
+  },
+  {
+   "level": 3,
+   "name": "Candles",
+   "products": 13
+  },
+  {
+   "level": 3,
+   "name": "Cat Beds",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Cat Cages & Playpens",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Cat Trees, Perches & Scratchers",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Ceiling Fan Light Kits",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Ceiling Lights",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Chair Mats",
+   "products": 91
+  },
+  {
+   "level": 3,
+   "name": "Chairs & Seating",
+   "products": 2324
+  },
+  {
+   "level": 3,
+   "name": "Chandeliers",
+   "products": 421
+  },
+  {
+   "level": 3,
+   "name": "Changing Table Pads & Covers",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Changing Table Toppers",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Changing Tables",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Chicken Coop Accessories",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Christmas Decorations",
+   "products": 20
+  },
+  {
+   "level": 3,
+   "name": "Christmas Holiday Lighting",
+   "products": 13
+  },
+  {
+   "level": 3,
+   "name": "Christmas Storage",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Christmas Tree Decorations",
+   "products": 72
+  },
+  {
+   "level": 3,
+   "name": "Christmas Trees",
+   "products": 65
+  },
+  {
+   "level": 3,
+   "name": "Classic Game Tables",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Classroom Decorations",
+   "products": 8
+  },
+  {
+   "level": 3,
+   "name": "Closet Accessories",
+   "products": 34
+  },
+  {
+   "level": 3,
+   "name": "Closet Storage & Organization",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Closet Systems",
+   "products": 73
+  },
+  {
+   "level": 3,
+   "name": "Clothes Drying Racks",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Clothes Racks & Garment Racks",
+   "products": 96
+  },
+  {
+   "level": 3,
+   "name": "Coat Racks & Umbrella Stands",
+   "products": 141
+  },
+  {
+   "level": 3,
+   "name": "Coffee Tables",
+   "products": 5
+  },
+  {
+   "level": 3,
+   "name": "Coffee Tables & End Tables",
+   "products": 2322
+  },
+  {
+   "level": 3,
+   "name": "Coffee, Espresso, & Tea",
+   "products": 36
+  },
+  {
+   "level": 3,
+   "name": "Colanders, Strainers, & Salad Spinners",
+   "products": 72
+  },
+  {
+   "level": 3,
+   "name": "Commercial Floor Care",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Commercial Lighting",
+   "products": 17
+  },
+  {
+   "level": 3,
+   "name": "Commercial Plumbing Parts & Accessories",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Commercial Signage",
+   "products": 62
+  },
+  {
+   "level": 3,
+   "name": "Commercial Work Tables",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Computer & Training Tables",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Computer Lab Furniture",
+   "products": 29
+  },
+  {
+   "level": 3,
+   "name": "Console Tables",
+   "products": 611
+  },
+  {
+   "level": 3,
+   "name": "Conversion Rails",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Cooking Utensils",
+   "products": 51
+  },
+  {
+   "level": 3,
+   "name": "Cooktops",
+   "products": 7
+  },
+  {
+   "level": 3,
+   "name": "Cookware Sets",
+   "products": 5
+  },
+  {
+   "level": 3,
+   "name": "Cooling",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Core Plumbing",
+   "products": 119
+  },
+  {
+   "level": 3,
+   "name": "Countertop & Sink Organization",
+   "products": 25
+  },
+  {
+   "level": 3,
+   "name": "Countertop Bath Accessories",
+   "products": 186
+  },
+  {
+   "level": 3,
+   "name": "Cradles & Bassinets",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Crafts & Sewing",
+   "products": 20
+  },
+  {
+   "level": 3,
+   "name": "Crib Bedding Sets",
+   "products": 132
+  },
+  {
+   "level": 3,
+   "name": "Crib Mattresses",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Crib Sheets",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Crib Skirts & Accessories",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Cribs",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Cuisinart",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Curtain Hardware & Accessories",
+   "products": 155
+  },
+  {
+   "level": 3,
+   "name": "Curtains & Drapes",
+   "products": 581
+  },
+  {
+   "level": 3,
+   "name": "Cutting Boards",
+   "products": 17
+  },
+  {
+   "level": 3,
+   "name": "Dartboards & Cabinets",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Daybeds",
+   "products": 175
+  },
+  {
+   "level": 3,
+   "name": "Deck Boxes & Patio Storage",
+   "products": 105
+  },
+  {
+   "level": 3,
+   "name": "Decorative Boxes",
+   "products": 5
+  },
+  {
+   "level": 3,
+   "name": "Decorative Objects",
+   "products": 370
+  },
+  {
+   "level": 3,
+   "name": "Decorative Plates & Bowls",
+   "products": 18
+  },
+  {
+   "level": 3,
+   "name": "Decorative Trays",
+   "products": 46
+  },
+  {
+   "level": 3,
+   "name": "Desk Pads",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Desks",
+   "products": 885
+  },
+  {
+   "level": 3,
+   "name": "Desktop Organization",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Dining Tables & Seating",
+   "products": 1717
+  },
+  {
+   "level": 3,
+   "name": "Dinnerware",
+   "products": 214
+  },
+  {
+   "level": 3,
+   "name": "Display & China Cabinets",
+   "products": 17
+  },
+  {
+   "level": 3,
+   "name": "Dog Beds",
+   "products": 13
+  },
+  {
+   "level": 3,
+   "name": "Dog Bowls & Feeding Supplies",
+   "products": 32
+  },
+  {
+   "level": 3,
+   "name": "Dog Crates & Kennels",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Dollies",
+   "products": 13
+  },
+  {
+   "level": 3,
+   "name": "Door Hardware & Accessories",
+   "products": 194
+  },
+  {
+   "level": 3,
+   "name": "Dorm D\u00e9cor",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Down Comforters & Duvet Inserts",
+   "products": 16
+  },
+  {
+   "level": 3,
+   "name": "Drawer Organizers",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Dressers & Chests",
+   "products": 590
+  },
+  {
+   "level": 3,
+   "name": "Drinkware",
+   "products": 109
+  },
+  {
+   "level": 3,
+   "name": "Dryers",
+   "products": 30
+  },
+  {
+   "level": 3,
+   "name": "Easter Decorations",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Electric Presses, Grills & Griddles",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Ergonomic Accessories",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Fall D\u00e9cor",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Faux Flowers",
+   "products": 223
+  },
+  {
+   "level": 3,
+   "name": "Faux Plants",
+   "products": 25
+  },
+  {
+   "level": 3,
+   "name": "File & Paper Organization",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Filing Cabinets",
+   "products": 9
+  },
+  {
+   "level": 3,
+   "name": "Fire Pits",
+   "products": 13
+  },
+  {
+   "level": 3,
+   "name": "Flags",
+   "products": 36
+  },
+  {
+   "level": 3,
+   "name": "Flatware & Cutlery",
+   "products": 101
+  },
+  {
+   "level": 3,
+   "name": "Flatware Sets",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Floor Lamps",
+   "products": 24
+  },
+  {
+   "level": 3,
+   "name": "Floor Tiles & Wall Tiles",
+   "products": 901
+  },
+  {
+   "level": 3,
+   "name": "Flooring",
+   "products": 20
+  },
+  {
+   "level": 3,
+   "name": "Flooring Installation & Accessories",
+   "products": 171
+  },
+  {
+   "level": 3,
+   "name": "Flush Mount Lighting",
+   "products": 5
+  },
+  {
+   "level": 3,
+   "name": "Flushometers",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Folding Tables",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Food Pantries",
+   "products": 62
+  },
+  {
+   "level": 3,
+   "name": "Food Storage & Canisters",
+   "products": 154
+  },
+  {
+   "level": 3,
+   "name": "Foodservice Racks & Shelving",
+   "products": 18
+  },
+  {
+   "level": 3,
+   "name": "Foosball Tables",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Fountain Accessories",
+   "products": 7
+  },
+  {
+   "level": 3,
+   "name": "Fourth of July Decorations",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Fruit & Vegetable Tools",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Futons & Daybeds",
+   "products": 35
+  },
+  {
+   "level": 3,
+   "name": "Game Parts & Accessories",
+   "products": 8
+  },
+  {
+   "level": 3,
+   "name": "Gaming Chairs",
+   "products": 47
+  },
+  {
+   "level": 3,
+   "name": "Garage Floors & Mats",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Garage Shelving Accessories",
+   "products": 11
+  },
+  {
+   "level": 3,
+   "name": "Garage Storage Cabinets",
+   "products": 27
+  },
+  {
+   "level": 3,
+   "name": "Garden Carts",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Garden D\u00e9cor",
+   "products": 115
+  },
+  {
+   "level": 3,
+   "name": "Garlands & Swag",
+   "products": 7
+  },
+  {
+   "level": 3,
+   "name": "Gazebos",
+   "products": 20
+  },
+  {
+   "level": 3,
+   "name": "Globes",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Gold Wedding",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Greenhouse Supplies",
+   "products": 13
+  },
+  {
+   "level": 3,
+   "name": "Greenhouses",
+   "products": 101
+  },
+  {
+   "level": 3,
+   "name": "Grill Tools & Outdoor Cooking Accessories",
+   "products": 15
+  },
+  {
+   "level": 3,
+   "name": "Grills & Outdoor Cooking",
+   "products": 9
+  },
+  {
+   "level": 3,
+   "name": "Grooming Tables & Tubs",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Guest & Reception Chairs",
+   "products": 14
+  },
+  {
+   "level": 3,
+   "name": "Hall Trees",
+   "products": 11
+  },
+  {
+   "level": 3,
+   "name": "Hampers & Laundry Baskets",
+   "products": 167
+  },
+  {
+   "level": 3,
+   "name": "Hangers",
+   "products": 13
+  },
+  {
+   "level": 3,
+   "name": "Heating",
+   "products": 8
+  },
+  {
+   "level": 3,
+   "name": "Home Accessories",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Home Hardware",
+   "products": 207
+  },
+  {
+   "level": 3,
+   "name": "Hot Tub Accessories",
+   "products": 9
+  },
+  {
+   "level": 3,
+   "name": "Hot Tubs",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Hybrid Mattresses",
+   "products": 68
+  },
+  {
+   "level": 3,
+   "name": "Indoor Basketball Games",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Indoor Fountains",
+   "products": 30
+  },
+  {
+   "level": 3,
+   "name": "Indoor Gardening",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Indoor Play",
+   "products": 28
+  },
+  {
+   "level": 3,
+   "name": "Innerspring Mattresses",
+   "products": 80
+  },
+  {
+   "level": 3,
+   "name": "Interior Doors",
+   "products": 46
+  },
+  {
+   "level": 3,
+   "name": "Jewelry Armoires",
+   "products": 55
+  },
+  {
+   "level": 3,
+   "name": "Kids Armoires",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Kids Beds",
+   "products": 357
+  },
+  {
+   "level": 3,
+   "name": "Kids Desks",
+   "products": 94
+  },
+  {
+   "level": 3,
+   "name": "Kids Headboards",
+   "products": 30
+  },
+  {
+   "level": 3,
+   "name": "Kids Nightstands",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Kitchen & Dining Chairs",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Kitchen & Dining Tables",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Kitchen & Tabletop",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Kitchen Gadgets",
+   "products": 25
+  },
+  {
+   "level": 3,
+   "name": "Kitchen Islands & Carts",
+   "products": 273
+  },
+  {
+   "level": 3,
+   "name": "Kitchen Sinks & Faucet Components",
+   "products": 259
+  },
+  {
+   "level": 3,
+   "name": "Knives & Accessories",
+   "products": 10
+  },
+  {
+   "level": 3,
+   "name": "Landscape Lighting",
+   "products": 105
+  },
+  {
+   "level": 3,
+   "name": "Large Appliance Parts & Accessories",
+   "products": 11
+  },
+  {
+   "level": 3,
+   "name": "Laundry Accessories",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Laundry Room Organizers",
+   "products": 18
+  },
+  {
+   "level": 3,
+   "name": "Lids & Covers",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Light Bulbs",
+   "products": 189
+  },
+  {
+   "level": 3,
+   "name": "Light Shades",
+   "products": 45
+  },
+  {
+   "level": 3,
+   "name": "Lighted Art Glass",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Lighting Components",
+   "products": 37
+  },
+  {
+   "level": 3,
+   "name": "Lighting Replacement Glass",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Lighting Shades",
+   "products": 43
+  },
+  {
+   "level": 3,
+   "name": "Live Plants",
+   "products": 17
+  },
+  {
+   "level": 3,
+   "name": "Living Room Furniture",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Living Room Furniture Sale",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Living Room Sets",
+   "products": 161
+  },
+  {
+   "level": 3,
+   "name": "Luggage Racks",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Mail & Key Wall Organizers",
+   "products": 23
+  },
+  {
+   "level": 3,
+   "name": "Mailboxes",
+   "products": 54
+  },
+  {
+   "level": 3,
+   "name": "Makeup Vanities",
+   "products": 11
+  },
+  {
+   "level": 3,
+   "name": "Mantel & Tabletop Clocks",
+   "products": 23
+  },
+  {
+   "level": 3,
+   "name": "Mattress Covers & Protectors",
+   "products": 29
+  },
+  {
+   "level": 3,
+   "name": "Mattress Pads & Toppers",
+   "products": 111
+  },
+  {
+   "level": 3,
+   "name": "Meat & Seafood Tools",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Memo Boards",
+   "products": 54
+  },
+  {
+   "level": 3,
+   "name": "Mixers & Attachments",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Monitor Stands & Risers",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Monogram Beverage Servers",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Mops, Brooms, and Dusters",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Mortar & Pestle Sets",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Multi Game Tables",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Music Room Furniture",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Natural Material Storage",
+   "products": 48
+  },
+  {
+   "level": 3,
+   "name": "Night Lights",
+   "products": 27
+  },
+  {
+   "level": 3,
+   "name": "Nightstands",
+   "products": 323
+  },
+  {
+   "level": 3,
+   "name": "Nursery Furniture Sets",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Nursery Gliders, Rockers & Recliners",
+   "products": 22
+  },
+  {
+   "level": 3,
+   "name": "Office Chair Accessories",
+   "products": 21
+  },
+  {
+   "level": 3,
+   "name": "Office Chairs",
+   "products": 597
+  },
+  {
+   "level": 3,
+   "name": "Office Cubicles & Partitions",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Office Furniture Sets",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Office Seating",
+   "products": 33
+  },
+  {
+   "level": 3,
+   "name": "Office Sofas & Loveseats",
+   "products": 10
+  },
+  {
+   "level": 3,
+   "name": "Office Stools",
+   "products": 37
+  },
+  {
+   "level": 3,
+   "name": "Office Storage & Filing",
+   "products": 116
+  },
+  {
+   "level": 3,
+   "name": "Office Storage Cabinets",
+   "products": 226
+  },
+  {
+   "level": 3,
+   "name": "Ottomans & Poufs",
+   "products": 267
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Animal Care",
+   "products": 31
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Ceiling Lights",
+   "products": 27
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Club Chairs",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Covers",
+   "products": 167
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Flooring & Tile",
+   "products": 7
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Fountains",
+   "products": 31
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Games",
+   "products": 33
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Holiday Decorations",
+   "products": 8
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Kitchens",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Lanterns & Lamps",
+   "products": 50
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Lighting",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Pillows & Cushions",
+   "products": 45
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Playground & Recreation",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Seating & Patio Chairs",
+   "products": 805
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Serving & Tableware",
+   "products": 51
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Shade Accessories",
+   "products": 6
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Tables",
+   "products": 83
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Thermometers",
+   "products": 61
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Umbrellas",
+   "products": 79
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Wall D\u00e9cor",
+   "products": 128
+  },
+  {
+   "level": 3,
+   "name": "Outdoor Wall Lighting",
+   "products": 121
+  },
+  {
+   "level": 3,
+   "name": "Patio Bar Furniture",
+   "products": 97
+  },
+  {
+   "level": 3,
+   "name": "Patio Furniture Sets",
+   "products": 640
+  },
+  {
+   "level": 3,
+   "name": "Patio Rocking Chairs & Gliders",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Pendant Lighting",
+   "products": 37
+  },
+  {
+   "level": 3,
+   "name": "Pergolas",
+   "products": 60
+  },
+  {
+   "level": 3,
+   "name": "Pet Gates, Fences & Doors",
+   "products": 54
+  },
+  {
+   "level": 3,
+   "name": "Photo Albums",
+   "products": 5
+  },
+  {
+   "level": 3,
+   "name": "Pillow Protectors",
+   "products": 7
+  },
+  {
+   "level": 3,
+   "name": "Pillow Shams & Euro Shams",
+   "products": 8
+  },
+  {
+   "level": 3,
+   "name": "Plant Stands & Accessories",
+   "products": 78
+  },
+  {
+   "level": 3,
+   "name": "Planters",
+   "products": 248
+  },
+  {
+   "level": 3,
+   "name": "Plates",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Playroom Furniture",
+   "products": 226
+  },
+  {
+   "level": 3,
+   "name": "Poker & Card Tables",
+   "products": 52
+  },
+  {
+   "level": 3,
+   "name": "Post Lights",
+   "products": 5
+  },
+  {
+   "level": 3,
+   "name": "Pot Racks",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Pots, Pans & Skillets",
+   "products": 54
+  },
+  {
+   "level": 3,
+   "name": "Potting Tables",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Pressure & Slow Cookers",
+   "products": 119
+  },
+  {
+   "level": 3,
+   "name": "Projection & Screens",
+   "products": 5
+  },
+  {
+   "level": 3,
+   "name": "Queen Mattresses",
+   "products": 42
+  },
+  {
+   "level": 3,
+   "name": "Ramps",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Range Hoods",
+   "products": 96
+  },
+  {
+   "level": 3,
+   "name": "Ranges",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Reception Desks & Suites",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Reception Sofas & Loveseats",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Recessed Lighting",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Recreation & Physical Education",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Refrigerators & Freezers",
+   "products": 59
+  },
+  {
+   "level": 3,
+   "name": "Restaurant Table Bases",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Restaurant Table Tops",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Restaurant Tables",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Safes",
+   "products": 72
+  },
+  {
+   "level": 3,
+   "name": "Salt Lamps",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Sauna Accessories",
+   "products": 6
+  },
+  {
+   "level": 3,
+   "name": "Saunas",
+   "products": 48
+  },
+  {
+   "level": 3,
+   "name": "Scented Oils & Diffusers",
+   "products": 18
+  },
+  {
+   "level": 3,
+   "name": "School Chairs & Seating",
+   "products": 54
+  },
+  {
+   "level": 3,
+   "name": "School Desks",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "School Storage",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "School Tables",
+   "products": 100
+  },
+  {
+   "level": 3,
+   "name": "Science Lab Furniture",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Sectionals",
+   "products": 462
+  },
+  {
+   "level": 3,
+   "name": "Security Lights & Flood Lights",
+   "products": 8
+  },
+  {
+   "level": 3,
+   "name": "Serveware",
+   "products": 149
+  },
+  {
+   "level": 3,
+   "name": "Serving Trays & Platters",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Shed Accessories",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Sheds",
+   "products": 99
+  },
+  {
+   "level": 3,
+   "name": "Sheets & Pillowcases",
+   "products": 231
+  },
+  {
+   "level": 3,
+   "name": "Shop All Rebrilliant",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Shower Curtain Hooks",
+   "products": 153
+  },
+  {
+   "level": 3,
+   "name": "Shower Curtains & Accessories",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Shower Curtains & Shower Liners",
+   "products": 128
+  },
+  {
+   "level": 3,
+   "name": "Showers & Bathtubs",
+   "products": 519
+  },
+  {
+   "level": 3,
+   "name": "Sideboards & Buffets",
+   "products": 234
+  },
+  {
+   "level": 3,
+   "name": "Slipcovers",
+   "products": 18
+  },
+  {
+   "level": 3,
+   "name": "Small Space Living Rooms",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Smoke Detectors",
+   "products": 19
+  },
+  {
+   "level": 3,
+   "name": "Sofas",
+   "products": 494
+  },
+  {
+   "level": 3,
+   "name": "Spice Jars & Spice Racks",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Sports Team Fan Shop & Memorabillia",
+   "products": 25
+  },
+  {
+   "level": 3,
+   "name": "Stained Glass Panels",
+   "products": 6
+  },
+  {
+   "level": 3,
+   "name": "Statues & Sculptures",
+   "products": 261
+  },
+  {
+   "level": 3,
+   "name": "Storage Drawers",
+   "products": 37
+  },
+  {
+   "level": 3,
+   "name": "Storage Racks & Shelving Units",
+   "products": 122
+  },
+  {
+   "level": 3,
+   "name": "Storage Trunks",
+   "products": 8
+  },
+  {
+   "level": 3,
+   "name": "String Lights",
+   "products": 11
+  },
+  {
+   "level": 3,
+   "name": "TV Stands & Media Storage Furniture",
+   "products": 581
+  },
+  {
+   "level": 3,
+   "name": "Table & Kitchen Linens",
+   "products": 143
+  },
+  {
+   "level": 3,
+   "name": "Table Accents",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Table Lamps",
+   "products": 330
+  },
+  {
+   "level": 3,
+   "name": "Table Parts",
+   "products": 12
+  },
+  {
+   "level": 3,
+   "name": "Table Tennis Tables",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Tabletop & Board Games",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Tableware & Drinkware Sale",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Tapestries",
+   "products": 8
+  },
+  {
+   "level": 3,
+   "name": "Teen Beds",
+   "products": 13
+  },
+  {
+   "level": 3,
+   "name": "Teen Bookcases",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Teen Desk Chairs",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Teen Desks",
+   "products": 10
+  },
+  {
+   "level": 3,
+   "name": "Teen Dressers",
+   "products": 5
+  },
+  {
+   "level": 3,
+   "name": "Teen Headboards",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Teen Lounge Furniture",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Teen Nightstands",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Television Shop All Characters",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Thanksgiving Decorations",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Theater Seating",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Therapeutic Cushions",
+   "products": 5
+  },
+  {
+   "level": 3,
+   "name": "Throw Pillows",
+   "products": 721
+  },
+  {
+   "level": 3,
+   "name": "Toddler & Kids Bedroom Furniture",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Toddler Bedding",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Toilet Brushes",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Toilet Seat Decals",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Toilets & Bidets",
+   "products": 121
+  },
+  {
+   "level": 3,
+   "name": "Tool Storage",
+   "products": 11
+  },
+  {
+   "level": 3,
+   "name": "Towel Storage",
+   "products": 191
+  },
+  {
+   "level": 3,
+   "name": "Toy Boxes & Benches",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Track Lighting",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Trash & Recycling",
+   "products": 99
+  },
+  {
+   "level": 3,
+   "name": "Trellises",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Turf",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Under Cabinet Lighting",
+   "products": 89
+  },
+  {
+   "level": 3,
+   "name": "Valances & Kitchen Curtains",
+   "products": 32
+  },
+  {
+   "level": 3,
+   "name": "Valentine's Day Decorations",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Vases, Urns, Jars & Bottles",
+   "products": 39
+  },
+  {
+   "level": 3,
+   "name": "Wade Logan\u00ae Patio Furniture",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "Wall & Display Shelves",
+   "products": 57
+  },
+  {
+   "level": 3,
+   "name": "Wall Accents",
+   "products": 532
+  },
+  {
+   "level": 3,
+   "name": "Wall Clocks",
+   "products": 272
+  },
+  {
+   "level": 3,
+   "name": "Wall Decals",
+   "products": 58
+  },
+  {
+   "level": 3,
+   "name": "Wall Lights",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Wall Maps",
+   "products": 1
+  },
+  {
+   "level": 3,
+   "name": "Wall Sconces",
+   "products": 140
+  },
+  {
+   "level": 3,
+   "name": "Wall and Display Shelves",
+   "products": 219
+  },
+  {
+   "level": 3,
+   "name": "Wallpaper",
+   "products": 17
+  },
+  {
+   "level": 3,
+   "name": "Walls & Ceilings",
+   "products": 117
+  },
+  {
+   "level": 3,
+   "name": "Washer & Dryer Sets",
+   "products": 39
+  },
+  {
+   "level": 3,
+   "name": "Washing Machines",
+   "products": 22
+  },
+  {
+   "level": 3,
+   "name": "Water Filtration",
+   "products": 6
+  },
+  {
+   "level": 3,
+   "name": "Weathervanes & Cupolas",
+   "products": 2
+  },
+  {
+   "level": 3,
+   "name": "White Wedding",
+   "products": 3
+  },
+  {
+   "level": 3,
+   "name": "Wine & Beverage Coolers",
+   "products": 38
+  },
+  {
+   "level": 3,
+   "name": "Workbenches",
+   "products": 4
+  },
+  {
+   "level": 3,
+   "name": "Wreaths",
+   "products": 26
+  }
+ ]
+}

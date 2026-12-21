@@ -1,0 +1,21 @@
+{
+  "theme": "base",
+  "themeCSS": ".flowchart-link{stroke-width:1px !important} .node rect,.node path{stroke-width:1px !important}",
+  "flowchart": {
+    "curve": "basis",
+    "padding": 22,
+    "nodeSpacing": 40,
+    "rankSpacing": 45
+  },
+  "themeVariables": {
+    "background": "#ffffff",
+    "primaryColor": "#ffffff",
+    "primaryTextColor": "#1f2328",
+    "primaryBorderColor": "#6e7781",
+    "lineColor": "#57606a",
+    "textColor": "#1f2328",
+    "edgeLabelBackground": "#ffffff",
+    "fontFamily": "Helvetica, Arial, sans-serif",
+    "fontSize": "15px"
+  }
+}
